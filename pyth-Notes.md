@@ -1,6 +1,6 @@
 
 
-### python bogotobogo Notes
+**python bogotobogo Notes**
 http://www.bogotobogo.com/python/pytut.php  
 
 ### hadoop single node Install
