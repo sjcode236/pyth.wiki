@@ -20,7 +20,7 @@ pycharm is commercail
 =========================================
 
 
-
+Rob Gance email:  gancelot@yahoo.com
 Our course resources (provided for your own personal use at home, if desired):
 
 Student Manual:
