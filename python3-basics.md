@@ -42,7 +42,32 @@ pycharm
   tools ->  Python console 
 
 ------------------------------------
+https://regex101.com/tests
+https://txt2re.com/
+gancelot@yahoo.com  
 
+Good url:
+https://automatetheboringstuff.com
+
+Similar to our course, nothing advanced:
+https://python.swaroopch.com/stdlib.html
+
+Another Python tutorial:
+http://thepythonguru.com/
+
+Long, time, recommended Python tutorial resource:
+https://learnpythonthehardway.org/book/
+
+Decebt slide-based tutorial:
+https://stephensugden.com/crash_into_python/
+
+Contains some intermediate topics (generators, decorators, ...):
+http://www.learnpython.org/
+
+http://www.diveintopython3.net/
+
+
+------------------------------------
 import sys
 print(sys.version)
 
