@@ -36,12 +36,12 @@ Student Files:
 https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_student_files.zip
 
 
-===============================
+===============================   
 pycharm 
   file -> settings -> Project: student_files -> Project  Interpreter (here you can select the python interpretor)
   tools ->  Python console 
 
-------------------------------------
+------------------------------------   
 https://regex101.com/tests
 https://txt2re.com/
 gancelot@yahoo.com  
@@ -68,7 +68,7 @@ http://www.diveintopython3.net/
 
 
 
-**************************************************************************************************
+**#*********************************************************************************************
 
 import sys
 print(sys.version)
