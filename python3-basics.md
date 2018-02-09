@@ -19,23 +19,27 @@ pycharm is commercail
     
 =========================================
 
-
+Instructor
 Rob Gance email:  gancelot@yahoo.com
-Our course resources (provided for your own personal use at home, if desired):
 
 Student Manual:
 https://www.dropbox.com/s/d0ijr59fbodkxb5/IN1467%20Intensive%20Introduction%20to%20Python.pdf?dl=0
-
 Instructor Slides:
 https://www.dropbox.com/s/yehczglqt4mmjcm/IN1467_Intensive_Introduction_to_Python_instructor_slides.pdf?dl=0
-
 Student files:
 https://www.dropbox.com/s/nko3ugjkwcukmq0/IN1467_student_files.zip?dl=0
+Student Manual:
+https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_Intensive_Introduction_to_Python.compressed.pdf
+Instructor Slides:
+https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_Intensive_Introduction_to_Python_instructor_slides.pdf
+Student Files:
+https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_student_files.zip
 
 
 ===============================
 pycharm 
   file -> settings -> Project: student_files -> Project  Interpreter (here you can select the python interpretor)
+  tools ->  Python console 
 
 ------------------------------------
 
