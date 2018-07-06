@@ -22,17 +22,17 @@ pycharm is commercail
 Instructor
 Rob Gance email:  gancelot@yahoo.com
 
-Student Manual:
+Student Manual:    
 https://www.dropbox.com/s/d0ijr59fbodkxb5/IN1467%20Intensive%20Introduction%20to%20Python.pdf?dl=0
-Instructor Slides:
+Instructor Slides:   
 https://www.dropbox.com/s/yehczglqt4mmjcm/IN1467_Intensive_Introduction_to_Python_instructor_slides.pdf?dl=0
-Student files:
+Student files:   
 https://www.dropbox.com/s/nko3ugjkwcukmq0/IN1467_student_files.zip?dl=0
-Student Manual:
-https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_Intensive_Introduction_to_Python.compressed.pdf
-Instructor Slides:
+Student Manual:   
+https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_Intensive_Introduction_to_Python.compressed.pdf    
+Instructor Slides:    
 https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_Intensive_Introduction_to_Python_instructor_slides.pdf
-Student Files:
+Student Files:    
 https://cpcs-patching.wellsfargo.net/repositorymanager/MWS_Tooling/jim/PythonClass/IN1467_student_files.zip
 
 
@@ -52,19 +52,19 @@ https://automatetheboringstuff.com
 Similar to our course, nothing advanced:
 https://python.swaroopch.com/stdlib.html
 
-Another Python tutorial:
-http://thepythonguru.com/
+Another Python tutorial:     
+http://thepythonguru.com/    
 
-Long, time, recommended Python tutorial resource:
-https://learnpythonthehardway.org/book/
+Long, time, recommended Python tutorial resource:    
+https://learnpythonthehardway.org/book/    
 
-Decebt slide-based tutorial:
-https://stephensugden.com/crash_into_python/
+Decebt slide-based tutorial:    
+https://stephensugden.com/crash_into_python/     
 
-Contains some intermediate topics (generators, decorators, ...):
-http://www.learnpython.org/
+Contains some intermediate topics (generators, decorators, ...):     
+http://www.learnpython.org/      
 
-http://www.diveintopython3.net/
+http://www.diveintopython3.net/    
 
 
 
@@ -73,7 +73,8 @@ http://www.diveintopython3.net/
 import sys
 print(sys.version)
 
-C:\ProgramData\Anaconda3\python.exe   C:\Users\dtc_train_wsnc_wec8\Documents\student_files\ch01_overview\04_sorting.py
+C:\ProgramData\Anaconda3\python.exe   
+C:\Users\dtc_train_wsnc_wec8\Documents\student_files\ch01_overview\04_sorting.py    
  
 
 ===========================================
@@ -85,11 +86,11 @@ def my_func(greeting):
 
 
 my_func('hello')
---------------------------
-•Strings are immutable sequencesof Unicode characters
-–Type: str
-–Formal notation:my_str= str('Python is great!')
-–Literal notation:my_str= 'Python is great!'
+--------------------------        
+•Strings are immutable sequencesof Unicode characters       
+–Type: str          
+–Formal notation:my_str= str('Python is great!')           
+–Literal notation:my_str= 'Python is great!'         
 
 
  –May use single or double quotes  (PEP-8 does not have a preference)
